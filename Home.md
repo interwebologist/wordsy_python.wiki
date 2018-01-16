@@ -1,4 +1,4 @@
-![Wordsy for Etsy.](http://ispeakcomputer.com/images/wordsy_etsy_app.png)
+![Wordsy for Etsy.](http://ispeakcomputer.com/resume/images/wordsy_etsy_app.png)
 
 # Wordsy - Track Trending Etsy Listings Most Frequent Tags
 
